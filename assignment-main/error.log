@@ -1,0 +1,2177 @@
+Starting project at C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend
+env: load .env
+env: export API_URL
+Starting Metro Bundler
+env: load .env
+env: export API_URL
+Starting Webpack on port 19006 in development mode.
+(node:14400) [DEP_WEBPACK_DEV_SERVER_CONSTRUCTOR] DeprecationWarning: Using 'compiler' as the first argument is deprecated. Please use 'options' as the first argument and 'compiler' as the second argument.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:14400) [DEP_WEBPACK_DEV_SERVER_LISTEN] DeprecationWarning: 'listen' is deprecated. Please use the async 'start' or 'startCallback' method.
+Waiting on http://localhost:8083
+Logs for your project will appear below.
+Unable to resolve asset "./assets/icon.svg" from "icon" in your app.json or app.config.js
+[1m[33mWARNING[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/gestures/reanimatedWrapper.js:31:15[39m[22m
+Module not found: Can't resolve 'react-native-reanimated'
+[0m [90m 29 |[39m
+ [90m 30 |[39m [36mtry[39m {
+[31m[1m>[22m[39m[90m 31 |[39m   [33mReanimated[39m [33m=[39m require([32m'react-native-reanimated'[39m)[33m;[39m
+ [90m    |[39m               [31m[1m^[22m[39m
+ [90m 32 |[39m } [36mcatch[39m (e) {
+ [90m 33 |[39m   [90m// When 'react-native-reanimated' is not available we want to quietly continue[39m
+ [90m 34 |[39m   [90m// @ts-ignore TS demands the variable to be initialized[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./api/api.js:1:26[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m axios [36mfrom[39m [32m'axios'[39m[33m;[39m
+ [90m   |[39m                          [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m [33mConstants[39m [36mfrom[39m [32m'expo-constants'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Background.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m type [33mProps[39m [33m=[39m [33mViewProps[39m [33m&[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/Header.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/Header.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/Header.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackButton.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mI18nManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackButton.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mI18nManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackButton.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mI18nManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackground.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackground.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderTitle.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderTitle.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/getDefaultHeaderHeight.js[39m[22m [1m[32m1:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\@react-navigation\elements\lib\module\Header'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/MissingIcon.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mTextStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/MissingIcon.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mTextStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/PlatformPressable.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mEasing[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/ResourceSavingView.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/ResourceSavingView.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/ResourceSavingView.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/SafeAreaProviderCompat.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mDimensions[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/SafeAreaProviderCompat.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mDimensions[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/SafeAreaProviderCompat.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mDimensions[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Screen.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m   [33mRouteProp[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m {
+ [90m 11 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Screen.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  6 |[39m   [33mRouteProp[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m {
+ [90m 11 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/native/lib/module/Link.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m type { [33mNavigationAction[39m } [36mfrom[39m [32m'@react-navigation/core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mGestureResponderEvent[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mText[39m[33m,[39m [33mTextProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m useLinkProps [36mfrom[39m [32m'./useLinkProps'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/native/lib/module/Link.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m [90m 1 |[39m [36mimport[39m type { [33mNavigationAction[39m } [36mfrom[39m [32m'@react-navigation/core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mGestureResponderEvent[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mText[39m[33m,[39m [33mTextProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m useLinkProps [36mfrom[39m [32m'./useLinkProps'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/native/lib/module/useLinkProps.js:10:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m  8 |[39m } [36mfrom[39m [32m'@react-navigation/core'[39m[33m;[39m
+ [90m  9 |[39m [36mimport[39m type { [33mNavigationState[39m[33m,[39m [33mPartialState[39m } [36mfrom[39m [32m'@react-navigation/routers'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 10 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 11 |[39m [36mimport[39m { [33mGestureResponderEvent[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33mLinkingContext[39m [36mfrom[39m [32m'./LinkingContext'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/TransitionConfigs/CardStyleInterpolators.js[39m[22m [1m[32m2:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\@react-navigation\stack\lib\module\TransitionConfigs'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/TransitionConfigs/TransitionPresets.js[39m[22m [1m[32m1:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\@react-navigation\stack\lib\module\TransitionConfigs'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/utils/useKeyboardManager.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TextInput'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mHostComponent[39m[33m,[39m [33mKeyboard[39m[33m,[39m [33mTextInput[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mInputRef[39m [33m=[39m [33mReact[39m[33m.[39m[33mElementRef[39m[33m<[39m[33mHostComponent[39m[33m<[39m[33munknown[39m[33m>>[39m [33m|[39m undefined[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/GestureHandler.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m type { [33mPanGestureHandlerProperties[39m } [36mfrom[39m [32m'react-native-gesture-handler'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m   [33mRoute[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  6 |[39m   [33mRoute[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderSegment.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m  6 |[39m   [33mHeaderTitle[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m {
+ [90m 10 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 11 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderSegment.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m   [33mHeaderTitle[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m {
+ [90m 10 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 11 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/ModalStatusBarManager.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mStatusBar[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type { [33mEdgeInsets[39m } [36mfrom[39m [32m'react-native-safe-area-context'[39m[33m;[39m
+ [90m 5 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Screens.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mlet[39m [33mScreens[39m[33m:[39m [36mtypeof[39m [36mimport[39m([32m'react-native-screens'[39m) [33m|[39m undefined[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/Card.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mInteractionManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/Card.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mInteractionManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/Card.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mInteractionManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+ [90m  7 |[39m [36mimport[39m { [33mRoute[39m[33m,[39m useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m type { [33mLayout[39m[33m,[39m [33mScene[39m } [36mfrom[39m [32m'../../types'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  6 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+ [90m  7 |[39m [36mimport[39m { [33mRoute[39m[33m,[39m useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m type { [33mLayout[39m[33m,[39m [33mScene[39m } [36mfrom[39m [32m'../../types'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardSheet.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m [33mViewProps[39m [33m&[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardSheet.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m [33mViewProps[39m [33m&[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardStack.js:12:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 15 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardStack.js:12:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 15 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/StackView.js:11:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  9 |[39m   [33mStackNavigationState[39m[33m,[39m
+ [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 12 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mEdgeInsets[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/StackView.js:11:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  9 |[39m   [33mStackNavigationState[39m[33m,[39m
+ [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 12 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mEdgeInsets[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo-constants/build/Constants.js:2:67[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { [33mExpoConfig[39m } [36mfrom[39m [32m'@expo/config-types'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mCodedError[39m[33m,[39m [33mNativeModulesProxy[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+ [90m   |[39m                                                                   [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mNativeModules[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo-modules-core/build/EventEmitter.js:1:34[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m invariant [36mfrom[39m [32m'invariant'[39m[33m;[39m
+ [90m   |[39m                                  [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mNativeEventEmitter[39m[33m,[39m [33mNativeModules[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mconst[39m nativeEmitterSubscriptionKey [33m=[39m [32m'@@nativeEmitterSubscription@@'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo-modules-core/build/Platform.js[39m[22m [1m[32m1:0-73[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\expo-modules-core\build'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/launch/registerRootComponent.js:3:31[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/AppRegistry'
+[0m [90m 1 |[39m [36mimport[39m [32m'expo/build/Expo.fx'[39m[33m;[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                               [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m { [33mAppRegistry[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mimport[39m { createRoot } [36mfrom[39m [32m'./createRoot'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/launch/registerRootComponent.js:3:31[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [32m'expo/build/Expo.fx'[39m[33m;[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                               [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m { [33mAppRegistry[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mimport[39m { createRoot } [36mfrom[39m [32m'./createRoot'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/launch/withDevTools.js:2:31[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [33mConstants[39m[33m,[39m { [33mExecutionEnvironment[39m } [36mfrom[39m [32m'expo-constants'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                               [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingView[39m [36mfrom[39m [32m'../environment/DevLoadingView'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/EnableNewWebImplementation.js[39m[22m [1m[32m1:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/DrawerLayout.js:11[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  9 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m invariant [36mfrom[39m [32m'invariant'[39m[33m;[39m
+ [90m 12 |[39m [36mimport[39m {
+ [90m 13 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 14 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/DrawerLayout.js:11[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  9 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m invariant [36mfrom[39m [32m'invariant'[39m[33m;[39m
+ [90m 12 |[39m [36mimport[39m {
+ [90m 13 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 14 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureButtons.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureButtons.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureComponents.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/FlatList'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mFlatList[39m [36mas[39m [33mRNFlatList[39m[33m,[39m
+ [90m 4 |[39m   [33mSwitch[39m [36mas[39m [33mRNSwitch[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureComponents.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TextInput'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mFlatList[39m [36mas[39m [33mRNFlatList[39m[33m,[39m
+ [90m 4 |[39m   [33mSwitch[39m [36mas[39m [33mRNSwitch[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureComponents.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mFlatList[39m [36mas[39m [33mRNFlatList[39m[33m,[39m
+ [90m 4 |[39m   [33mSwitch[39m [36mas[39m [33mRNSwitch[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureHandlerButton.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mexport[39m [36mdefault[39m [33mReact[39m[33m.[39mforwardRef[33m<[39m[33mView[39m[33m>[39m((props[33m,[39m ref) [33m=>[39m ([0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureHandlerRootView.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mPropsWithChildren[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m [33mGestureHandlerRootViewContext[39m [36mfrom[39m [32m'../GestureHandlerRootViewContext'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/Swipeable.js:6[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 7 |[39m [36mimport[39m {
+ [90m 8 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 9 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/Swipeable.js:6[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 7 |[39m [36mimport[39m {
+ [90m 8 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 9 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/gestureHandlerRootHOC.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m hoistNonReactStatics [36mfrom[39m [32m'hoist-non-react-statics'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m [33mGestureHandlerRootView[39m [36mfrom[39m [32m'./GestureHandlerRootView'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/GenericTouchable.js:2[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableHighlight.js:3[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mGenericTouchable[39m[33m,[39m {
+ [90m 4 |[39m   [33mGenericTouchableProps[39m[33m,[39m
+ [90m 5 |[39m   [33mTOUCHABLE_STATE[39m[33m,[39m
+ [90m 6 |[39m } [36mfrom[39m [32m'./GenericTouchable'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableHighlight.js:3[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mGenericTouchable[39m[33m,[39m {
+ [90m 4 |[39m   [33mGenericTouchableProps[39m[33m,[39m
+ [90m 5 |[39m   [33mTOUCHABLE_STATE[39m[33m,[39m
+ [90m 6 |[39m } [36mfrom[39m [32m'./GenericTouchable'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableOpacity.js[39m[22m [1m[32m42:0-66[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/StyleSheet' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module\components\touchables'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableOpacity.js[39m[22m [1m[32m43:0-54[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/View' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module\components\touchables'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/createHandler.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mPlatform[39m[33m,[39m
+ [90m 4 |[39m   [33mUIManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/gestureHandlerCommon.js[39m[22m [1m[32m4:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module\handlers'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/gestures/GestureDetector.js:45[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 43 |[39m   tagMessage[33m,[39m
+ [90m 44 |[39m } [36mfrom[39m [32m'../../utils'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 45 |[39m [36mimport[39m { getShadowNodeFromRef } [36mfrom[39m [32m'../../getShadowNodeFromRef'[39m[33m;[39m
+ [90m 46 |[39m [36mimport[39m { [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 47 |[39m [36mimport[39m type [33mRNGestureHandlerModuleWeb[39m [36mfrom[39m [32m'../../RNGestureHandlerModule.web'[39m[33m;[39m
+ [90m 48 |[39m [36mimport[39m { onGestureHandlerEvent } [36mfrom[39m [32m'./eventReceiver'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/NativeSafeAreaProvider.web.js:3:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [90m/* eslint-env browser */[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m { [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 5 |[39m [36mimport[39m type { [33mNativeSafeAreaProviderProps[39m } [36mfrom[39m [32m'./SafeArea.types'[39m[33m;[39m
+ [90m 6 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/SafeAreaContext.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mDimensions[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mNativeSafeAreaProvider[39m } [36mfrom[39m [32m'./NativeSafeAreaProvider'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/SafeAreaView.web.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { useSafeAreaInsets } [36mfrom[39m [32m'./SafeAreaContext'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/SafeAreaView.web.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { useSafeAreaInsets } [36mfrom[39m [32m'./SafeAreaContext'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-screens/lib/module/index.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { [33mReactNode[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m[33m,[39m [33mImageProps[39m[33m,[39m [33mImage[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mScreenProps[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-screens/lib/module/utils.js[39m[22m [1m[32m2:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-screens\lib\module'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Image/index.js:23[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 21 |[39m [36mimport[39m [33mImageLoader[39m [36mfrom[39m [32m'../../modules/ImageLoader'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mPixelRatio[39m [36mfrom[39m [32m'../PixelRatio'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextAncestorContext[39m [36mfrom[39m [32m'../Text/TextAncestorContext'[39m[33m;[39m
+ [90m 25 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 26 |[39m [36mimport[39m { warnOnce } [36mfrom[39m [32m'../../modules/warnOnce'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Image/index.js:25[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextAncestorContext[39m [36mfrom[39m [32m'../Text/TextAncestorContext'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 25 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 26 |[39m [36mimport[39m { warnOnce } [36mfrom[39m [32m'../../modules/warnOnce'[39m[33m;[39m
+ [90m 27 |[39m [36mvar[39m [33mERRORED[39m [33m=[39m [32m'ERRORED'[39m[33m;[39m
+ [90m 28 |[39m [36mvar[39m [33mLOADED[39m [33m=[39m [32m'LOADED'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Pressable/index.js:20[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 18 |[39m [36mimport[39m useHover [36mfrom[39m [32m'../../modules/useHover'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m usePressEvents [36mfrom[39m [32m'../../modules/usePressEvents'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 20 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 21 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 22 |[39m [90m/**[39m
+ [90m 23 |[39m [90m * Component used to build display components that should respond to whether the[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Pressable/index.js:21[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 19 |[39m [36mimport[39m usePressEvents [36mfrom[39m [32m'../../modules/usePressEvents'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 21 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 22 |[39m [90m/**[39m
+ [90m 23 |[39m [90m * Component used to build display components that should respond to whether the[39m
+ [90m 24 |[39m [90m * component is currently pressed or not.[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/RefreshControl/index.js:13[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 11 |[39m [90m */[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 15 |[39m [36mfunction[39m [33mRefreshControl[39m(props) {
+ [90m 16 |[39m   [36mvar[39m colors [33m=[39m props[33m.[39mcolors[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/ScrollViewBase.js:14[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../../modules/useMergeRefs'[39m[33m;[39m
+ [90m 17 |[39m [36mfunction[39m normalizeScrollEvent(e) {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/ScrollViewBase.js:15[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 13 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 15 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../../modules/useMergeRefs'[39m[33m;[39m
+ [90m 17 |[39m [36mfunction[39m normalizeScrollEvent(e) {
+ [90m 18 |[39m   [36mreturn[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/index.js:21[39m[22m
+Module not found: Can't resolve '../Platform'
+[0m [90m 19 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m mergeRefs [36mfrom[39m [32m'../../modules/mergeRefs'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 21 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../Platform'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mScrollViewBase[39m [36mfrom[39m [32m'./ScrollViewBase'[39m[33m;[39m
+ [90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextInputState[39m [36mfrom[39m [32m'../../modules/TextInputState'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/index.js:23[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 21 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../Platform'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mScrollViewBase[39m [36mfrom[39m [32m'./ScrollViewBase'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextInputState[39m [36mfrom[39m [32m'../../modules/TextInputState'[39m[33m;[39m
+ [90m 25 |[39m [36mimport[39m [33mUIManager[39m [36mfrom[39m [32m'../UIManager'[39m[33m;[39m
+ [90m 26 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/index.js:26[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 24 |[39m [36mimport[39m [33mTextInputState[39m [36mfrom[39m [32m'../../modules/TextInputState'[39m[33m;[39m
+ [90m 25 |[39m [36mimport[39m [33mUIManager[39m [36mfrom[39m [32m'../UIManager'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 26 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 27 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 28 |[39m [36mimport[39m warning [36mfrom[39m [32m'fbjs/lib/warning'[39m[33m;[39m
+ [90m 29 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Switch/index.js:19[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 17 |[39m [36mimport[39m createElement [36mfrom[39m [32m'../createElement'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m multiplyStyleLengthValue [36mfrom[39m [32m'../../modules/multiplyStyleLengthValue'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 19 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 21 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m
+ [90m 22 |[39m [36mvar[39m thumbDefaultBoxShadow [33m=[39m [32m'0px 1px 3px rgba(0,0,0,0.5)'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Switch/index.js:20[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 18 |[39m [36mimport[39m multiplyStyleLengthValue [36mfrom[39m [32m'../../modules/multiplyStyleLengthValue'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 20 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 21 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m
+ [90m 22 |[39m [36mvar[39m thumbDefaultBoxShadow [33m=[39m [32m'0px 1px 3px rgba(0,0,0,0.5)'[39m[33m;[39m
+ [90m 23 |[39m [36mvar[39m thumbFocusedBoxShadow [33m=[39m thumbDefaultBoxShadow [33m+[39m [32m", 0 0 0 10px rgba(0,0,0,0.1)"[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/modules/UnimplementedView/index.js:13[39m[22m
+Module not found: Can't resolve '../../exports/View'
+[0m [90m 11 |[39m [90m */[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../exports/View'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 15 |[39m
+ [90m 16 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/modules/createDOMProps/index.js:14[39m[22m
+Module not found: Can't resolve '../../exports/StyleSheet'
+[0m [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33mAccessibilityUtil[39m [36mfrom[39m [32m'../AccessibilityUtil'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../exports/StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m { warnOnce } [36mfrom[39m [32m'../warnOnce'[39m[33m;[39m
+ [90m 16 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m
+ [90m 17 |[39m [36mvar[39m hasOwnProperty [33m=[39m [33mObject[39m[33m.[39mprototype[33m.[39mhasOwnProperty[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/Animated.js:12[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m [90m 10 |[39m [90m */[39m
+ [90m 11 |[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m [33mFlatList[39m [36mfrom[39m [32m'./components/AnimatedFlatList'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mImage[39m [36mfrom[39m [32m'./components/AnimatedImage'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m [33mScrollView[39m [36mfrom[39m [32m'./components/AnimatedScrollView'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/components/AnimatedFlatList.js:13[39m[22m
+Module not found: Can't resolve '../../../../exports/FlatList'
+[0m [90m 11 |[39m
+ [90m 12 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mFlatList[39m [36mfrom[39m [32m'../../../../exports/FlatList'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m createAnimatedComponent [36mfrom[39m [32m'../createAnimatedComponent'[39m[33m;[39m
+ [90m 15 |[39m [90m/**[39m
+ [90m 16 |[39m [90m * @see https://github.com/facebook/react-native/commit/b8c8562[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/components/AnimatedText.js:12[39m[22m
+Module not found: Can't resolve '../../../../exports/Text'
+[0m [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33mText[39m [36mfrom[39m [32m'../../../../exports/Text'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m createAnimatedComponent [36mfrom[39m [32m'../createAnimatedComponent'[39m[33m;[39m
+ [90m 14 |[39m [36mexport[39m [36mdefault[39m createAnimatedComponent([33mText[39m)[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/components/AnimatedView.js:12[39m[22m
+Module not found: Can't resolve '../../../../exports/View'
+[0m [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../../exports/View'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m createAnimatedComponent [36mfrom[39m [32m'../createAnimatedComponent'[39m[33m;[39m
+ [90m 14 |[39m [36mexport[39m [36mdefault[39m createAnimatedComponent([33mView[39m)[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/createAnimatedComponent.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/StyleSheet'
+[0m [90m 14 |[39m [36mimport[39m useAnimatedProps [36mfrom[39m [32m'./useAnimatedProps'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../Utilities/useMergeRefs'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 19 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/createAnimatedComponent.js:17[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 15 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../Utilities/useMergeRefs'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 19 |[39m [90m/**[39m
+ [90m 20 |[39m [90m * Experimental implementation of `createAnimatedComponent` that is intended to[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/nodes/AnimatedStyle.js:17[39m[22m
+Module not found: Can't resolve '../../../../exports/StyleSheet'
+[0m [90m 15 |[39m [36mimport[39m [33mAnimatedWithChildren[39m [36mfrom[39m [32m'./AnimatedWithChildren'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mNativeAnimatedHelper[39m [36mfrom[39m [32m'../NativeAnimatedHelper'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 18 |[39m [36mvar[39m flattenStyle [33m=[39m [33mStyleSheet[39m[33m.[39mflatten[33m;[39m
+ [90m 19 |[39m [36mfunction[39m createAnimatedStyle(inputStyle) {
+ [90m 20 |[39m   [36mvar[39m style [33m=[39m flattenStyle(inputStyle)[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/EventEmitter/NativeEventEmitter.js:13[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m [90m 11 |[39m [32m'use strict'[39m[33m;[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mRCTDeviceEventEmitter[39m [36mfrom[39m [32m'./RCTDeviceEventEmitter'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m
+ [90m 16 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/SectionList/index.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m [90m 14 |[39m [36mimport[39m _objectWithoutPropertiesLoose [36mfrom[39m [32m"@babel/runtime/helpers/objectWithoutPropertiesLoose"[39m[33m;[39m
+ [90m 15 |[39m [36mvar[39m _excluded [33m=[39m [[32m"stickySectionHeadersEnabled"[39m][33m;[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mVirtualizedSectionList[39m [36mfrom[39m [32m'../VirtualizedSectionList'[39m[33m;[39m
+ [90m 19 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Utilities/Platform.js:1[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 2 |[39m [36mexport[39m [36mdefault[39m [33mPlatform[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/VirtualizedListCellRenderer.js:13[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 11 |[39m [90m */[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m { [33mVirtualizedListCellContextProvider[39m } [36mfrom[39m [32m'./VirtualizedListContext.js'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/VirtualizedListCellRenderer.js:14[39m[22m
+Module not found: Can't resolve '../../../exports/StyleSheet'
+[0m [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m { [33mVirtualizedListCellContextProvider[39m } [36mfrom[39m [32m'./VirtualizedListContext.js'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/index.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 14 |[39m [36mimport[39m [33mRefreshControl[39m [36mfrom[39m [32m'../../../exports/RefreshControl'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m [33mScrollView[39m [36mfrom[39m [32m'../../../exports/ScrollView'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mBatchinator[39m [36mfrom[39m [32m'../Batchinator'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m clamp [36mfrom[39m [32m'../Utilities/clamp'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/index.js:17[39m[22m
+Module not found: Can't resolve '../../../exports/StyleSheet'
+[0m [90m 15 |[39m [36mimport[39m [33mScrollView[39m [36mfrom[39m [32m'../../../exports/ScrollView'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mBatchinator[39m [36mfrom[39m [32m'../Batchinator'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m clamp [36mfrom[39m [32m'../Utilities/clamp'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m infoLog [36mfrom[39m [32m'../infoLog'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedSectionList/index.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 14 |[39m [90m */[39m
+ [90m 15 |[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mVirtualizedList[39m [36mfrom[39m [32m'../VirtualizedList'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m { keyExtractor [36mas[39m defaultKeyExtractor } [36mfrom[39m [32m'../VirtualizeUtils'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/FlatList'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TouchableOpacity'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/ActivityIndicator'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/FlatList'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TextInput'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TouchableOpacity'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Alert'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1mSupplied image is not a supported image type: C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\assets\favicon.svg[39m[22m
+
+[1mweb[39m[22m compiled with [1m[31m131 errors[39m[22m and [1m[33m1 warning[39m[22m
+[1m[33mWARNING[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/gestures/reanimatedWrapper.js:31:15[39m[22m
+Module not found: Can't resolve 'react-native-reanimated'
+[0m [90m 29 |[39m
+ [90m 30 |[39m [36mtry[39m {
+[31m[1m>[22m[39m[90m 31 |[39m   [33mReanimated[39m [33m=[39m require([32m'react-native-reanimated'[39m)[33m;[39m
+ [90m    |[39m               [31m[1m^[22m[39m
+ [90m 32 |[39m } [36mcatch[39m (e) {
+ [90m 33 |[39m   [90m// When 'react-native-reanimated' is not available we want to quietly continue[39m
+ [90m 34 |[39m   [90m// @ts-ignore TS demands the variable to be initialized[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./api/api.js:1:26[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m axios [36mfrom[39m [32m'axios'[39m[33m;[39m
+ [90m   |[39m                          [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m [33mConstants[39m [36mfrom[39m [32m'expo-constants'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Background.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m type [33mProps[39m [33m=[39m [33mViewProps[39m [33m&[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/Header.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/Header.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/Header.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackButton.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mI18nManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackButton.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mI18nManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackButton.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mI18nManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackground.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderBackground.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderTitle.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/HeaderTitle.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Header/getDefaultHeaderHeight.js[39m[22m [1m[32m1:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\@react-navigation\elements\lib\module\Header'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/MissingIcon.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mTextStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/MissingIcon.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mTextStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/PlatformPressable.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mEasing[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/ResourceSavingView.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/ResourceSavingView.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/ResourceSavingView.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/SafeAreaProviderCompat.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mDimensions[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/SafeAreaProviderCompat.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mDimensions[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/SafeAreaProviderCompat.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mDimensions[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Screen.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m   [33mRouteProp[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m {
+ [90m 11 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/elements/lib/module/Screen.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  6 |[39m   [33mRouteProp[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m {
+ [90m 11 |[39m   useSafeAreaFrame[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/native/lib/module/Link.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m type { [33mNavigationAction[39m } [36mfrom[39m [32m'@react-navigation/core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mGestureResponderEvent[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mText[39m[33m,[39m [33mTextProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m useLinkProps [36mfrom[39m [32m'./useLinkProps'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/native/lib/module/Link.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m [90m 1 |[39m [36mimport[39m type { [33mNavigationAction[39m } [36mfrom[39m [32m'@react-navigation/core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mGestureResponderEvent[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mText[39m[33m,[39m [33mTextProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m useLinkProps [36mfrom[39m [32m'./useLinkProps'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/native/lib/module/useLinkProps.js:10:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m  8 |[39m } [36mfrom[39m [32m'@react-navigation/core'[39m[33m;[39m
+ [90m  9 |[39m [36mimport[39m type { [33mNavigationState[39m[33m,[39m [33mPartialState[39m } [36mfrom[39m [32m'@react-navigation/routers'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 10 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 11 |[39m [36mimport[39m { [33mGestureResponderEvent[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33mLinkingContext[39m [36mfrom[39m [32m'./LinkingContext'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/TransitionConfigs/CardStyleInterpolators.js[39m[22m [1m[32m2:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\@react-navigation\stack\lib\module\TransitionConfigs'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/TransitionConfigs/TransitionPresets.js[39m[22m [1m[32m1:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\@react-navigation\stack\lib\module\TransitionConfigs'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/utils/useKeyboardManager.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TextInput'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mHostComponent[39m[33m,[39m [33mKeyboard[39m[33m,[39m [33mTextInput[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mInputRef[39m [33m=[39m [33mReact[39m[33m.[39m[33mElementRef[39m[33m<[39m[33mHostComponent[39m[33m<[39m[33munknown[39m[33m>>[39m [33m|[39m undefined[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/GestureHandler.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m type { [33mPanGestureHandlerProperties[39m } [36mfrom[39m [32m'react-native-gesture-handler'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m   [33mRoute[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  6 |[39m   [33mRoute[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderSegment.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m  6 |[39m   [33mHeaderTitle[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m {
+ [90m 10 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 11 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Header/HeaderSegment.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m   [33mHeaderTitle[39m[33m,[39m
+ [90m  7 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m {
+ [90m 10 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 11 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/ModalStatusBarManager.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mStatusBar[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type { [33mEdgeInsets[39m } [36mfrom[39m [32m'react-native-safe-area-context'[39m[33m;[39m
+ [90m 5 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Screens.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mlet[39m [33mScreens[39m[33m:[39m [36mtypeof[39m [36mimport[39m([32m'react-native-screens'[39m) [33m|[39m undefined[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/Card.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mInteractionManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/Card.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mInteractionManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/Card.js:2:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mInteractionManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  6 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+ [90m  7 |[39m [36mimport[39m { [33mRoute[39m[33m,[39m useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m type { [33mLayout[39m[33m,[39m [33mScene[39m } [36mfrom[39m [32m'../../types'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardContainer.js:8:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  6 |[39m } [36mfrom[39m [32m'@react-navigation/elements'[39m[33m;[39m
+ [90m  7 |[39m [36mimport[39m { [33mRoute[39m[33m,[39m useTheme } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m  8 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m  9 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m type { [33mLayout[39m[33m,[39m [33mScene[39m } [36mfrom[39m [32m'../../types'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardSheet.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m [33mViewProps[39m [33m&[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardSheet.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m type [33mProps[39m [33m=[39m [33mViewProps[39m [33m&[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardStack.js:12:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 15 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/CardStack.js:12:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+ [90m 11 |[39m [36mimport[39m [33mColor[39m [36mfrom[39m [32m'color'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 15 |[39m   [33mLayoutChangeEvent[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/StackView.js:11:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  9 |[39m   [33mStackNavigationState[39m[33m,[39m
+ [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 12 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mEdgeInsets[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/@react-navigation/stack/lib/module/views/Stack/StackView.js:11:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  9 |[39m   [33mStackNavigationState[39m[33m,[39m
+ [90m 10 |[39m } [36mfrom[39m [32m'@react-navigation/native'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m    |[39m                              [31m[1m^[22m[39m
+ [90m 12 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m {
+ [90m 14 |[39m   [33mEdgeInsets[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo-constants/build/Constants.js:2:67[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { [33mExpoConfig[39m } [36mfrom[39m [32m'@expo/config-types'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mCodedError[39m[33m,[39m [33mNativeModulesProxy[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+ [90m   |[39m                                                                   [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mPlatform[39m[33m,[39m [33mNativeModules[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo-modules-core/build/EventEmitter.js:1:34[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m invariant [36mfrom[39m [32m'invariant'[39m[33m;[39m
+ [90m   |[39m                                  [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mNativeEventEmitter[39m[33m,[39m [33mNativeModules[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mconst[39m nativeEmitterSubscriptionKey [33m=[39m [32m'@@nativeEmitterSubscription@@'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo-modules-core/build/Platform.js[39m[22m [1m[32m1:0-73[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\expo-modules-core\build'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/environment/DevLoadingView.js:2:68[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m { [33mEventEmitter[39m } [36mfrom[39m [32m'expo-modules-core'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState[33m,[39m useRef[33m,[39m useMemo } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                                    [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mText[39m[33m,[39m [33mPlatform[39m[33m,[39m [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingViewNativeModule[39m [36mfrom[39m [32m'./DevLoadingViewNativeModule'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/launch/registerRootComponent.js:3:31[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/AppRegistry'
+[0m [90m 1 |[39m [36mimport[39m [32m'expo/build/Expo.fx'[39m[33m;[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                               [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m { [33mAppRegistry[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mimport[39m { createRoot } [36mfrom[39m [32m'./createRoot'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/launch/registerRootComponent.js:3:31[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [32m'expo/build/Expo.fx'[39m[33m;[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                               [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m { [33mAppRegistry[39m[33m,[39m [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mimport[39m { createRoot } [36mfrom[39m [32m'./createRoot'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/expo/build/launch/withDevTools.js:2:31[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [33mConstants[39m[33m,[39m { [33mExecutionEnvironment[39m } [36mfrom[39m [32m'expo-constants'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                               [31m[1m^[22m[39m
+ [90m 3 |[39m [36mimport[39m { [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33mDevLoadingView[39m [36mfrom[39m [32m'../environment/DevLoadingView'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/EnableNewWebImplementation.js[39m[22m [1m[32m1:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/DrawerLayout.js:11[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m  9 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m invariant [36mfrom[39m [32m'invariant'[39m[33m;[39m
+ [90m 12 |[39m [36mimport[39m {
+ [90m 13 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 14 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/DrawerLayout.js:11[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m  9 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 10 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 11 |[39m [36mimport[39m invariant [36mfrom[39m [32m'invariant'[39m[33m;[39m
+ [90m 12 |[39m [36mimport[39m {
+ [90m 13 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 14 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureButtons.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureButtons.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 4 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureComponents.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/FlatList'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mFlatList[39m [36mas[39m [33mRNFlatList[39m[33m,[39m
+ [90m 4 |[39m   [33mSwitch[39m [36mas[39m [33mRNSwitch[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureComponents.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TextInput'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mFlatList[39m [36mas[39m [33mRNFlatList[39m[33m,[39m
+ [90m 4 |[39m   [33mSwitch[39m [36mas[39m [33mRNSwitch[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureComponents.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mFlatList[39m [36mas[39m [33mRNFlatList[39m[33m,[39m
+ [90m 4 |[39m   [33mSwitch[39m [36mas[39m [33mRNSwitch[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureHandlerButton.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mexport[39m [36mdefault[39m [33mReact[39m[33m.[39mforwardRef[33m<[39m[33mView[39m[33m>[39m((props[33m,[39m ref) [33m=>[39m ([0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/GestureHandlerRootView.web.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mPropsWithChildren[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m [33mGestureHandlerRootViewContext[39m [36mfrom[39m [32m'../GestureHandlerRootViewContext'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/Swipeable.js:6[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 7 |[39m [36mimport[39m {
+ [90m 8 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 9 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/Swipeable.js:6[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 4 |[39m
+ [90m 5 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 6 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 7 |[39m [36mimport[39m {
+ [90m 8 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 9 |[39m   [33mStyleSheet[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/gestureHandlerRootHOC.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mStyleSheet[39m[33m,[39m [33mStyleProp[39m[33m,[39m [33mViewStyle[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m hoistNonReactStatics [36mfrom[39m [32m'hoist-non-react-statics'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m [33mGestureHandlerRootView[39m [36mfrom[39m [32m'./GestureHandlerRootView'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/GenericTouchable.js:2[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mAnimated[39m[33m,[39m
+ [90m 5 |[39m   [33mPlatform[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableHighlight.js:3[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m [90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mGenericTouchable[39m[33m,[39m {
+ [90m 4 |[39m   [33mGenericTouchableProps[39m[33m,[39m
+ [90m 5 |[39m   [33mTOUCHABLE_STATE[39m[33m,[39m
+ [90m 6 |[39m } [36mfrom[39m [32m'./GenericTouchable'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableHighlight.js:3[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m { [33mComponent[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33mGenericTouchable[39m[33m,[39m {
+ [90m 4 |[39m   [33mGenericTouchableProps[39m[33m,[39m
+ [90m 5 |[39m   [33mTOUCHABLE_STATE[39m[33m,[39m
+ [90m 6 |[39m } [36mfrom[39m [32m'./GenericTouchable'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableOpacity.js[39m[22m [1m[32m42:0-66[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/StyleSheet' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module\components\touchables'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/components/touchables/TouchableOpacity.js[39m[22m [1m[32m43:0-54[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/View' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module\components\touchables'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/createHandler.js:1[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 2 |[39m [36mimport[39m {
+ [90m 3 |[39m   [33mPlatform[39m[33m,[39m
+ [90m 4 |[39m   [33mUIManager[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/gestureHandlerCommon.js[39m[22m [1m[32m4:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-gesture-handler\lib\module\handlers'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-gesture-handler/lib/module/handlers/gestures/GestureDetector.js:45[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Platform'
+[0m [90m 43 |[39m   tagMessage[33m,[39m
+ [90m 44 |[39m } [36mfrom[39m [32m'../../utils'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 45 |[39m [36mimport[39m { getShadowNodeFromRef } [36mfrom[39m [32m'../../getShadowNodeFromRef'[39m[33m;[39m
+ [90m 46 |[39m [36mimport[39m { [33mPlatform[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 47 |[39m [36mimport[39m type [33mRNGestureHandlerModuleWeb[39m [36mfrom[39m [32m'../../RNGestureHandlerModule.web'[39m[33m;[39m
+ [90m 48 |[39m [36mimport[39m { onGestureHandlerEvent } [36mfrom[39m [32m'./eventReceiver'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/NativeSafeAreaProvider.web.js:3:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m [90m 1 |[39m [90m/* eslint-env browser */[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 4 |[39m [36mimport[39m { [33mView[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 5 |[39m [36mimport[39m type { [33mNativeSafeAreaProviderProps[39m } [36mfrom[39m [32m'./SafeArea.types'[39m[33m;[39m
+ [90m 6 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/SafeAreaContext.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mDimensions[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mViewProps[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mNativeSafeAreaProvider[39m } [36mfrom[39m [32m'./NativeSafeAreaProvider'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/SafeAreaView.web.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { useSafeAreaInsets } [36mfrom[39m [32m'./SafeAreaContext'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-safe-area-context/lib/module/SafeAreaView.web.js:1:30[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                              [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { useSafeAreaInsets } [36mfrom[39m [32m'./SafeAreaContext'[39m[33m;[39m
+ [90m 4 |[39m [36mimport[39m type {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-screens/lib/module/index.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { [33mReactNode[39m } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mAnimated[39m[33m,[39m [33mView[39m[33m,[39m [33mViewProps[39m[33m,[39m [33mImageProps[39m[33m,[39m [33mImage[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m {
+ [90m 4 |[39m   [33mScreenProps[39m[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-screens/lib/module/utils.js[39m[22m [1m[32m2:0-62[39m[22m
+[1mModule [1m[31mnot found[39m[22m[1m: [1m[31mError[39m[22m[1m: Can't resolve 'react-native-web/dist/exports/Platform' in 'C:\Users\ahin1\Desktop\fullstack_assignment\payment_collection\project-root\frontend\node_modules\react-native-screens\lib\module'[39m[22m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Image/index.js:23[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 21 |[39m [36mimport[39m [33mImageLoader[39m [36mfrom[39m [32m'../../modules/ImageLoader'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mPixelRatio[39m [36mfrom[39m [32m'../PixelRatio'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextAncestorContext[39m [36mfrom[39m [32m'../Text/TextAncestorContext'[39m[33m;[39m
+ [90m 25 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 26 |[39m [36mimport[39m { warnOnce } [36mfrom[39m [32m'../../modules/warnOnce'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Image/index.js:25[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextAncestorContext[39m [36mfrom[39m [32m'../Text/TextAncestorContext'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 25 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 26 |[39m [36mimport[39m { warnOnce } [36mfrom[39m [32m'../../modules/warnOnce'[39m[33m;[39m
+ [90m 27 |[39m [36mvar[39m [33mERRORED[39m [33m=[39m [32m'ERRORED'[39m[33m;[39m
+ [90m 28 |[39m [36mvar[39m [33mLOADED[39m [33m=[39m [32m'LOADED'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Pressable/index.js:20[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 18 |[39m [36mimport[39m useHover [36mfrom[39m [32m'../../modules/useHover'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m usePressEvents [36mfrom[39m [32m'../../modules/usePressEvents'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 20 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 21 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 22 |[39m [90m/**[39m
+ [90m 23 |[39m [90m * Component used to build display components that should respond to whether the[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Pressable/index.js:21[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 19 |[39m [36mimport[39m usePressEvents [36mfrom[39m [32m'../../modules/usePressEvents'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 21 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 22 |[39m [90m/**[39m
+ [90m 23 |[39m [90m * Component used to build display components that should respond to whether the[39m
+ [90m 24 |[39m [90m * component is currently pressed or not.[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/RefreshControl/index.js:13[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 11 |[39m [90m */[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 15 |[39m [36mfunction[39m [33mRefreshControl[39m(props) {
+ [90m 16 |[39m   [36mvar[39m colors [33m=[39m props[33m.[39mcolors[33m,[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/ScrollViewBase.js:14[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../../modules/useMergeRefs'[39m[33m;[39m
+ [90m 17 |[39m [36mfunction[39m normalizeScrollEvent(e) {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/ScrollViewBase.js:15[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 13 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 15 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../../modules/useMergeRefs'[39m[33m;[39m
+ [90m 17 |[39m [36mfunction[39m normalizeScrollEvent(e) {
+ [90m 18 |[39m   [36mreturn[39m {[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/index.js:21[39m[22m
+Module not found: Can't resolve '../Platform'
+[0m [90m 19 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m mergeRefs [36mfrom[39m [32m'../../modules/mergeRefs'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 21 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../Platform'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mScrollViewBase[39m [36mfrom[39m [32m'./ScrollViewBase'[39m[33m;[39m
+ [90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextInputState[39m [36mfrom[39m [32m'../../modules/TextInputState'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/index.js:23[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 21 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../Platform'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mScrollViewBase[39m [36mfrom[39m [32m'./ScrollViewBase'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 23 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 24 |[39m [36mimport[39m [33mTextInputState[39m [36mfrom[39m [32m'../../modules/TextInputState'[39m[33m;[39m
+ [90m 25 |[39m [36mimport[39m [33mUIManager[39m [36mfrom[39m [32m'../UIManager'[39m[33m;[39m
+ [90m 26 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/ScrollView/index.js:26[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 24 |[39m [36mimport[39m [33mTextInputState[39m [36mfrom[39m [32m'../../modules/TextInputState'[39m[33m;[39m
+ [90m 25 |[39m [36mimport[39m [33mUIManager[39m [36mfrom[39m [32m'../UIManager'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 26 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 27 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 28 |[39m [36mimport[39m warning [36mfrom[39m [32m'fbjs/lib/warning'[39m[33m;[39m
+ [90m 29 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Switch/index.js:19[39m[22m
+Module not found: Can't resolve '../StyleSheet'
+[0m [90m 17 |[39m [36mimport[39m createElement [36mfrom[39m [32m'../createElement'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m multiplyStyleLengthValue [36mfrom[39m [32m'../../modules/multiplyStyleLengthValue'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 19 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 21 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m
+ [90m 22 |[39m [36mvar[39m thumbDefaultBoxShadow [33m=[39m [32m'0px 1px 3px rgba(0,0,0,0.5)'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/exports/Switch/index.js:20[39m[22m
+Module not found: Can't resolve '../View'
+[0m [90m 18 |[39m [36mimport[39m multiplyStyleLengthValue [36mfrom[39m [32m'../../modules/multiplyStyleLengthValue'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 20 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../View'[39m[33m;[39m
+ [90m 21 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m
+ [90m 22 |[39m [36mvar[39m thumbDefaultBoxShadow [33m=[39m [32m'0px 1px 3px rgba(0,0,0,0.5)'[39m[33m;[39m
+ [90m 23 |[39m [36mvar[39m thumbFocusedBoxShadow [33m=[39m thumbDefaultBoxShadow [33m+[39m [32m", 0 0 0 10px rgba(0,0,0,0.1)"[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/modules/UnimplementedView/index.js:13[39m[22m
+Module not found: Can't resolve '../../exports/View'
+[0m [90m 11 |[39m [90m */[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../exports/View'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 15 |[39m
+ [90m 16 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/modules/createDOMProps/index.js:14[39m[22m
+Module not found: Can't resolve '../../exports/StyleSheet'
+[0m [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33mAccessibilityUtil[39m [36mfrom[39m [32m'../AccessibilityUtil'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../exports/StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m { warnOnce } [36mfrom[39m [32m'../warnOnce'[39m[33m;[39m
+ [90m 16 |[39m [36mvar[39m emptyObject [33m=[39m {}[33m;[39m
+ [90m 17 |[39m [36mvar[39m hasOwnProperty [33m=[39m [33mObject[39m[33m.[39mprototype[33m.[39mhasOwnProperty[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/Animated.js:12[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m [90m 10 |[39m [90m */[39m
+ [90m 11 |[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m [33mFlatList[39m [36mfrom[39m [32m'./components/AnimatedFlatList'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mImage[39m [36mfrom[39m [32m'./components/AnimatedImage'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m [33mScrollView[39m [36mfrom[39m [32m'./components/AnimatedScrollView'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/components/AnimatedFlatList.js:13[39m[22m
+Module not found: Can't resolve '../../../../exports/FlatList'
+[0m [90m 11 |[39m
+ [90m 12 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mFlatList[39m [36mfrom[39m [32m'../../../../exports/FlatList'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m createAnimatedComponent [36mfrom[39m [32m'../createAnimatedComponent'[39m[33m;[39m
+ [90m 15 |[39m [90m/**[39m
+ [90m 16 |[39m [90m * @see https://github.com/facebook/react-native/commit/b8c8562[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/components/AnimatedText.js:12[39m[22m
+Module not found: Can't resolve '../../../../exports/Text'
+[0m [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33mText[39m [36mfrom[39m [32m'../../../../exports/Text'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m createAnimatedComponent [36mfrom[39m [32m'../createAnimatedComponent'[39m[33m;[39m
+ [90m 14 |[39m [36mexport[39m [36mdefault[39m createAnimatedComponent([33mText[39m)[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/components/AnimatedView.js:12[39m[22m
+Module not found: Can't resolve '../../../../exports/View'
+[0m [90m 10 |[39m
+ [90m 11 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 12 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../../exports/View'[39m[33m;[39m
+ [90m 13 |[39m [36mimport[39m createAnimatedComponent [36mfrom[39m [32m'../createAnimatedComponent'[39m[33m;[39m
+ [90m 14 |[39m [36mexport[39m [36mdefault[39m createAnimatedComponent([33mView[39m)[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/createAnimatedComponent.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/StyleSheet'
+[0m [90m 14 |[39m [36mimport[39m useAnimatedProps [36mfrom[39m [32m'./useAnimatedProps'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../Utilities/useMergeRefs'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 19 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/createAnimatedComponent.js:17[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 15 |[39m [36mimport[39m useMergeRefs [36mfrom[39m [32m'../Utilities/useMergeRefs'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 19 |[39m [90m/**[39m
+ [90m 20 |[39m [90m * Experimental implementation of `createAnimatedComponent` that is intended to[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Animated/nodes/AnimatedStyle.js:17[39m[22m
+Module not found: Can't resolve '../../../../exports/StyleSheet'
+[0m [90m 15 |[39m [36mimport[39m [33mAnimatedWithChildren[39m [36mfrom[39m [32m'./AnimatedWithChildren'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mNativeAnimatedHelper[39m [36mfrom[39m [32m'../NativeAnimatedHelper'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 18 |[39m [36mvar[39m flattenStyle [33m=[39m [33mStyleSheet[39m[33m.[39mflatten[33m;[39m
+ [90m 19 |[39m [36mfunction[39m createAnimatedStyle(inputStyle) {
+ [90m 20 |[39m   [36mvar[39m style [33m=[39m flattenStyle(inputStyle)[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/EventEmitter/NativeEventEmitter.js:13[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m [90m 11 |[39m [32m'use strict'[39m[33m;[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mRCTDeviceEventEmitter[39m [36mfrom[39m [32m'./RCTDeviceEventEmitter'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m
+ [90m 16 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/SectionList/index.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m [90m 14 |[39m [36mimport[39m _objectWithoutPropertiesLoose [36mfrom[39m [32m"@babel/runtime/helpers/objectWithoutPropertiesLoose"[39m[33m;[39m
+ [90m 15 |[39m [36mvar[39m _excluded [33m=[39m [[32m"stickySectionHeadersEnabled"[39m][33m;[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mVirtualizedSectionList[39m [36mfrom[39m [32m'../VirtualizedSectionList'[39m[33m;[39m
+ [90m 19 |[39m [90m/**[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/Utilities/Platform.js:1[39m[22m
+Module not found: Can't resolve '../../../exports/Platform'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mPlatform[39m [36mfrom[39m [32m'../../../exports/Platform'[39m[33m;[39m
+ [90m 2 |[39m [36mexport[39m [36mdefault[39m [33mPlatform[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/VirtualizedListCellRenderer.js:13[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 11 |[39m [90m */[39m
+ [90m 12 |[39m
+[31m[1m>[22m[39m[90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m { [33mVirtualizedListCellContextProvider[39m } [36mfrom[39m [32m'./VirtualizedListContext.js'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/VirtualizedListCellRenderer.js:14[39m[22m
+Module not found: Can't resolve '../../../exports/StyleSheet'
+[0m [90m 12 |[39m
+ [90m 13 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 14 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m { [33mVirtualizedListCellContextProvider[39m } [36mfrom[39m [32m'./VirtualizedListContext.js'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33m*[39m [36mas[39m [33mReact[39m [36mfrom[39m [32m'react'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/index.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 14 |[39m [36mimport[39m [33mRefreshControl[39m [36mfrom[39m [32m'../../../exports/RefreshControl'[39m[33m;[39m
+ [90m 15 |[39m [36mimport[39m [33mScrollView[39m [36mfrom[39m [32m'../../../exports/ScrollView'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mBatchinator[39m [36mfrom[39m [32m'../Batchinator'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m clamp [36mfrom[39m [32m'../Utilities/clamp'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedList/index.js:17[39m[22m
+Module not found: Can't resolve '../../../exports/StyleSheet'
+[0m [90m 15 |[39m [36mimport[39m [33mScrollView[39m [36mfrom[39m [32m'../../../exports/ScrollView'[39m[33m;[39m
+ [90m 16 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m [33mStyleSheet[39m [36mfrom[39m [32m'../../../exports/StyleSheet'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m [33mBatchinator[39m [36mfrom[39m [32m'../Batchinator'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m clamp [36mfrom[39m [32m'../Utilities/clamp'[39m[33m;[39m
+ [90m 20 |[39m [36mimport[39m infoLog [36mfrom[39m [32m'../infoLog'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./node_modules/react-native-web/dist/vendor/react-native/VirtualizedSectionList/index.js:16[39m[22m
+Module not found: Can't resolve '../../../exports/View'
+[0m [90m 14 |[39m [90m */[39m
+ [90m 15 |[39m
+[31m[1m>[22m[39m[90m 16 |[39m [36mimport[39m [33mView[39m [36mfrom[39m [32m'../../../exports/View'[39m[33m;[39m
+ [90m 17 |[39m [36mimport[39m [33mVirtualizedList[39m [36mfrom[39m [32m'../VirtualizedList'[39m[33m;[39m
+ [90m 18 |[39m [36mimport[39m { keyExtractor [36mas[39m defaultKeyExtractor } [36mfrom[39m [32m'../VirtualizeUtils'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m invariant [36mfrom[39m [32m'fbjs/lib/invariant'[39m[33m;[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/FlatList'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TouchableOpacity'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/CustomerListScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/ActivityIndicator'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mActivityIndicator[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getCustomers } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/FlatList'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/HistoryScreen.js:1:51[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useEffect[33m,[39m useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                                   [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mFlatList[39m[33m,[39m [33mStyleSheet[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { getPaymentHistory } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/View'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Text'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TextInput'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/TouchableOpacity'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/StyleSheet'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1m[31mERROR[39m[22m in [1m./screens/PaymentScreen.js:1:40[39m[22m
+Module not found: Can't resolve 'react-native-web/dist/exports/Alert'
+[0m[31m[1m>[22m[39m[90m 1 |[39m [36mimport[39m [33mReact[39m[33m,[39m { useState } [36mfrom[39m [32m'react'[39m[33m;[39m
+ [90m   |[39m                                        [31m[1m^[22m[39m
+ [90m 2 |[39m [36mimport[39m { [33mView[39m[33m,[39m [33mText[39m[33m,[39m [33mTextInput[39m[33m,[39m [33mTouchableOpacity[39m[33m,[39m [33mStyleSheet[39m[33m,[39m [33mAlert[39m } [36mfrom[39m [32m'react-native'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { makePayment } [36mfrom[39m [32m'../api/services'[39m[33m;[39m
+ [90m 4 |[39m[0m
+
+[1mweb[39m[22m compiled with [1m[31m130 errors[39m[22m and [1m[33m1 warning[39m[22m
+Unable to resolve asset "./assets/icon.svg" from "icon" in your app.json or app.config.js
+Unable to resolve asset "./assets/icon.svg" from "icon" in your app.json or app.config.js
